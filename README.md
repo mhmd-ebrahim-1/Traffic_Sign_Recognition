@@ -1,9 +1,9 @@
 
 
-# 🚦 Industry Level Project: Traffic Sign Recognition (CNN)
+# 🚦 Traffic Sign Recognition (CNN)
 
 ## Overview
-This project represents the completion of **Task 8 (Industry Level)** in the Elevvo Machine Learning Internship. The goal was to build a robust model capable of classifying the 43 different types of traffic signs from the German Traffic Sign Recognition Benchmark (GTSRB) dataset. This project demonstrates proficiency in **Deep Learning and Computer Vision**.
+The goal is to build a robust model capable of classifying the 43 different types of traffic signs from the German Traffic Sign Recognition Benchmark (GTSRB) dataset. This project demonstrates proficiency in **Deep Learning and Computer Vision**.
 
 ---
 
@@ -31,7 +31,7 @@ The solution employs a Convolutional Neural Network (CNN) and advanced image pro
 
 | File Name | Description |
 | :--- | :--- |
-| **`Traffic_Sign_Recognition_CNN.ipynb`** | The main code file containing the full workflow (Preprocessing, Model Building, Training, and Evaluation). |
+| **`traffic-sign-recognition-cnn.ipynb`** | The main code file containing the full workflow (Preprocessing, Model Building, Training, and Evaluation). |
 | **`model_weights.h5`** | The saved weights of the final trained CNN model, allowing quick loading for inference without retraining. |
 | **`README.md`** | This documentation file, summarizing project details and performance. |
 | **`requirements.txt`** | List of all required Python packages (including TensorFlow, Keras, and OpenCV). |
@@ -42,7 +42,10 @@ The solution employs a Convolutional Neural Network (CNN) and advanced image pro
 ## How to Run
 1.  **Dependencies:** Install required libraries (see `requirements.txt`).
 2.  **Data:** Download the GTSRB dataset from Kaggle and place it in the appropriate input path.
-3.  **Execution:** Run the `Traffic_Sign_Recognition_CNN.ipynb` notebook sequentially.
+3.  **Execution:** Run the `traffic-sign-recognition-cnn.ipynb` notebook sequentially.
 
 ---
 
+
+## License
+MIT — see [LICENSE](LICENSE).
